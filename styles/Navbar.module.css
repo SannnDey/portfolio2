@@ -1,0 +1,7 @@
+.text {
+    font-size: 200%;
+    background: linear-gradient(90deg, #fcb3fc, #976f6f);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 800;
+}
