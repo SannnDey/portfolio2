@@ -1,7 +1,75 @@
-.text {
-    font-size: 200%;
-    background: linear-gradient(90deg, #fcb3fc, #976f6f);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    font-weight: 800;
+.navbar {
+  position: fixed;
+  top: 1.5rem;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 82%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 1rem 1.5rem;
+
+  border-radius: 1rem;
+  z-index: 50;
+
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: 0 0 35px rgba(2, 44, 134, 0.08);
+
+  transition: all 0.5s ease;
+}
+
+/* Saat scroll */
+.scrolled {
+  background: rgba(20, 26, 58, 0.459);
+  transform: translateX(-50%) scale(0.97);
+}
+
+/* Normal */
+.notScrolled {
+  background: rgba(48, 55, 148, 0.04);
+}
+
+/* Desktop Menu — Cinematic underline */
+.navItem {
+  position: relative;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.navItem span {
+  transition: opacity 0.3s ease;
+}
+
+.navItem:hover span {
+  opacity: 0.75;
+}
+
+.navItem::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -3px;
+  height: 2px;
+  width: 0;
+  background: rgba(255, 255, 255, 0.8);
+  border-radius: 2px;
+  transition: width 0.35s ease;
+}
+
+.navItem:hover::after {
+  width: 100%;
+}
+
+/* Mobile Slide Menu */
+.mobileMenu {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(18px);
+  border-left: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 0 40px rgba(255, 255, 255, 0.1);
+}
+
+.mobileMenu li:hover {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 0.75rem;
 }
